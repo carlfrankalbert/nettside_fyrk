@@ -64,7 +64,6 @@ export const konseptspeilTool = {
       resetButton: 'Start på nytt',
       editButton: 'Rediger',
       copyButton: 'Kopier',
-      humanCTA: 'Vil du snakke med et menneske? 20 min sparring.',
       backLink: '← Tilbake til FYRK',
       streaming: 'Analyserer...',
       incomplete: 'Responsen ser ut til å være ufullstendig',
