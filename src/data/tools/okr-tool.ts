@@ -57,7 +57,6 @@ export const okrTool = {
         'Når OKR-ene ligner mer på oppgaver enn mål',
         'Som utgangspunkt for diskusjon i teamet',
       ],
-      humanCTA: 'Vil du ha et menneskelig blikk i tillegg?',
       footnote: 'OKR-sjekken er laget av FYRK.',
     },
     // Context section strings
