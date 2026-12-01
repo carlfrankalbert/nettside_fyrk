@@ -154,7 +154,12 @@ TypeScript 6, lint-staged 17, `lucide-react` 1.x (all icons in use still exist),
 `@anthropic-ai/sdk` 0.127, `@cloudflare/workers-types` 5.
 
 **Still open:** TypeScript 7 — blocked until `@astrojs/check` supports it (it
-declares `typescript: ^5 || ^6`). Vitest 5 when it ships.
+declares `typescript: ^5 || ^6`).
+
+**Update 2026-12-01:** Vitest 5 and happy-dom 21 done. `@anthropic-ai/sdk` removed
+(its only user, the release-notes generator, went in #263). `package.json`
+`overrides` removed: `@astrojs/cloudflare` now requires a current wrangler itself,
+and the pin blocked Dependabot's adapter bumps.
 
 **Risk:** low, none of it reaches production output except `lucide-react`.
 
