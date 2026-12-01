@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # astro check refuses TypeScript 7.0. Revisit when TS 7.1 is stable and
+      # @astrojs/ts-content-mapper (the astro check successor) is out of experimental.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types:
