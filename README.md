@@ -56,7 +56,7 @@ Alle AI-verktøy bruker Claude API med streaming-respons, krever ingen innloggin
 | Beta | `/beta` | Beta-funksjoner (feature-flagget) |
 | Feature toggles | `/feature-toggles` | Administrasjon av feature flags |
 | Stats | `/stats` | Intern analytics (token-beskyttet) |
-| Releaselog | `/releaselog` | Automatisk genererte release notes |
+| Releaselog | `/releaselog` | Historisk arkiv over release notes (oppdateres ikke lenger) |
 
 ## Prosjektstruktur
 
@@ -129,12 +129,11 @@ Bevisst slankt — se `docs/testing.md`.
 
 ## CI/CD
 
-3 GitHub workflows. Produksjons-deploy går ikke via GitHub Actions, men via Cloudflare Workers Builds ved push til `main` (se `docs/routines/deploy.md`).
+2 GitHub workflows. Produksjons-deploy går ikke via GitHub Actions, men via Cloudflare Workers Builds ved push til `main` (se `docs/routines/deploy.md`).
 
 | Workflow | Trigger | Formål |
 |----------|---------|--------|
 | `ci.yml` | Push/PR | Typecheck, lint, unit, build, e2e + a11y, security audit |
-| `claude-code-review.yml` | PR | Automatisk kodegjennomgang |
 | `claude.yml` | `@claude` i issues/PR | Claude-assistent |
 
 ## Deployment
