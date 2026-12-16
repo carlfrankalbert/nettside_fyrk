@@ -25,7 +25,7 @@ describe('validateOrigin', () => {
 
   it('allows the production domain and its subdomains', () => {
     expect(validateOrigin(requestWith({ origin: 'https://fyrk.no', host: 'other' }))).toBe(true);
-    expect(validateOrigin(requestWith({ origin: 'https://loop.fyrk.no', host: 'other' }))).toBe(true);
+    expect(validateOrigin(requestWith({ origin: 'https://www.fyrk.no', host: 'other' }))).toBe(true);
   });
 
   it('rejects a cross-origin request', () => {

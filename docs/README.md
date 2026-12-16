@@ -17,6 +17,7 @@ docs/
   development/     Dev workflow, branches, testing, monitoring
   design/          Design principles, contrast, WCAG
   security/        Security testing docs
+  EXPERIMENTS.md   Retired experiments (archive tags, purpose, lessons)
 ```
 
 ### Features (`docs/features/`)
