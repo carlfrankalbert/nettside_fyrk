@@ -34,7 +34,7 @@ The aim was a searchable log of past decisions, built over time.
 
 **Why it was retired**
 - No real use. The Supabase project had been paused for inactivity.
-- The owner decided no data needed to be kept, so the database was deleted without a backup.
+- The owner decided no data needed to be kept. Deleting the Supabase project without a backup is approved, to be done after this removal is merged and fyrk.no is verified (not yet done when this was written).
 - It carried a second framework stack, its own database and auth, and a Pages project that rebuilt on every push and Dependabot branch: 527 deployments for an unused alpha.
 - It overlapped with Beslutningsloggen (`/beslutningslogg`), which needs no account, storage or backend and exports to Markdown.
 
