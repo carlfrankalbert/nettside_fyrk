@@ -266,31 +266,11 @@ When asked about changes, respond with:
 
 ---
 
-## 📰 Release Notes Contract
+## 🔖 Commits & PRs
 
-### PR Title & Body Template
-When creating PRs, include:
-- **User impact:** What changes for the end user?
-- **Why:** Motivation / problem being solved
-- **Risk:** What could break?
-- **Security/PII:** Any sensitive data implications?
-
-### Commit Conventions (Recommended)
-Use Conventional Commits prefixes:
-- `feat:` — new user-facing feature
-- `fix:` — bug fix
-- `perf:` — performance improvement
-- `security:` — security-related change
-- `docs:` — documentation only
-- `chore:` — tooling, deps, config
-
-### Label Conventions
-Apply labels to PRs for categorization:
-- `user-facing` — visible to end users
-- `security` — security-related
-- `performance` — performance improvement
-- `internal` — tooling/infra, not user-visible
-- `breaking` — breaking change requiring attention
+- Conventional Commits prefixes: `feat:`, `fix:`, `perf:`, `security:`, `docs:`, `chore:`.
+- PR body follows `.github/pull_request_template.md`.
+- The automatic release-notes pipeline was retired; `/releaselog` is a static archive (last entry 2026-09-30) and needs no PR labels.
 
 ---
 
